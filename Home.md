@@ -5,7 +5,7 @@ Welcome to the **kotlin-unreal** wiki!
 The aim of this project is to provide a good way of writting gameplay code in a productive and maintainable way.
 If you don't recognize your blueprints after a week they have been created or you're tired of writting macrocentric C++ code that makes the editor explode, you should definitely check this.
 
-kotlin-unreal allows you to use virtually every function that is available to a Blueprint by using the Javascript interoperation provided by [Unreal.js](https://github.com/ncsoft/Unreal.js/)
+**kotlin-unreal** allows you to use virtually every function that is available to a Blueprint by using the Javascript interoperation provided by [Unreal.js](https://github.com/ncsoft/Unreal.js/)
 
 Is this production ready? My lawyers said no. But they don't have a clue about programming.
 
