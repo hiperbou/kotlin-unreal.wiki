@@ -7,6 +7,6 @@ If you don't recognize your blueprints after a week they have been created or yo
 
 kotlin-unreal allows you to use virtually every function that is available to a Blueprint by using the Javascript interoperation provided by Unreal.js
 
-Is this production ready? My lawyer said no. But they don't have a clue about programming.
+Is this production ready? My lawyers said no. But they don't have a clue about programming.
 
 [Installation](https://github.com/hiperbou/kotlin-unreal/wiki/Installation)
