@@ -1,3 +1,5 @@
+## Adding the copyjs external tool to InteliJ IDEA
+
 First we need to add an external tool to run a batch file that will copy the compiled code to our Content folder.
 
 Go to (or a similar directory depending on your IDEA version):
@@ -24,6 +26,15 @@ Alternatively, you can add the external tool using the IDE following the followi
 
 Here you can see the configuration needed.
 ![](images/idea01.jpg)
+
+
+## Open and compile the kotlin-examples project
+
+Open IntelliJ IDEA and open the project located at `kotlin-unreal\kotlin-examples`. The folder should contain the file `kotlin-examples.iml` wich is the IntelliJ IDEA project.
+
+There will be a Build configuration selected by default. And pressing the green "Play" button, will compile the code and execute the "copyjs.bat" making the compiled code available to our Unreal project.
+![](images/idea02.jpg)
+
 
 
 
