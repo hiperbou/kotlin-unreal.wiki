@@ -22,7 +22,7 @@ We will add a tool named "copyjs" that will the call the batch "copyjs.bat", so 
 </toolSet>
 ```
 
-Alternatively, you can add the external tool using the IDE following the following [instructions](https://www.jetbrains.com/help/idea/configuring-third-party-tools.html)
+Alternatively, you can add the external tool using the IDE with the following [instructions](https://www.jetbrains.com/help/idea/configuring-third-party-tools.html)
 
 Here you can see the configuration needed.
 ![](images/idea01.jpg)
