@@ -9,4 +9,4 @@ If you don't recognize your blueprints after a week they have been created or yo
 
 Is this production ready? My lawyers said no. But they don't have a clue about programming.
 
-[Installation](https://github.com/hiperbou/kotlin-unreal/wiki/Installation)
+[Installation](Installation)
