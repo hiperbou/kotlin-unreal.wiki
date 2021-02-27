@@ -9,4 +9,7 @@ If you don't recognize your blueprints after a week they have been created or yo
 
 Is this production ready? My lawyers said no. But they don't have a clue about programming.
 
-[Installation](Installation)
+* [Installation](Installation)
+* [Configure IntelliJ IDEA](Configure-IntelliJ-IDEA)
+* [Hello World Tutorial](Hello-World)
+* [Packaging](Packaging)
