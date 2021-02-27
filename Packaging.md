@@ -12,6 +12,5 @@ Make sure you have the Scripts folder added to:
 Project Settings/Packaging/Additional Non-Assets Directories To Copy
 
 
-![Informative image](https://github.com/hiperbou/kotlin-unreal/blob/master/Screenshots/additional.jpg)
-
+[[images/additional.jpg]]
 
