@@ -33,6 +33,7 @@ Here you can see the configuration needed.
 Open IntelliJ IDEA and open the project located at `kotlin-unreal\kotlin-examples`. The folder should contain the file `kotlin-examples.iml` wich is the IntelliJ IDEA project.
 
 There will be a Build configuration selected by default. And pressing the green "Play" button, will compile the code and execute the "copyjs.bat" making the compiled code available to our Unreal project.
+
 ![](images/idea02.jpg)
 
 
