@@ -18,3 +18,8 @@ kotlin-unreal is developed using Unreal 4.26.1 and Kotlin 1.4.31, but may work w
 ## Check out the map examples
 
 Open the project with the Unreal Editor and open and play the maps located on the Maps directory inside the Content folder. Some of them might look empty at first, but the Kotlin magic will fill them with surprises when you get into the Play mode.
+
+
+## Configure IntelliJ IDEA
+
+Now it will be a good time to [configure IntelliJ IDEA](Configure-IntelliJ-IDEA) to be able to code.
