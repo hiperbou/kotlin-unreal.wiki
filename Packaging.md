@@ -12,7 +12,7 @@ You can do it after packaging, copying that folder to:
 Or just copy the contents to your project's `Content\Scripts` folder, so those will get copied automatically.
 
 Make sure you have the Scripts folder added to:
-Project Settings/Packaging/Additional Non-Assets Directories To Copy
+**Project Settings/Packaging/Additional Non-Assets Directories To Copy**
 
 
 [[images/additional.jpg]]
