@@ -23,3 +23,5 @@ Open the project with the Unreal Editor and open and play the maps located on th
 ## Configure IntelliJ IDEA
 
 Now it will be a good time to [configure IntelliJ IDEA](Configure-IntelliJ-IDEA) to be able to code.
+
+Next: [Configure IntelliJ IDEA](Configure-IntelliJ-IDEA)
