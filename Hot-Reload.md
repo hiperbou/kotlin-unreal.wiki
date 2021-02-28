@@ -7,17 +7,19 @@ In game programming, having low iteration times is very convenient, although cha
 If you finished the [Using Blueprint Properties](Using-Blueprint-Properties), you should have a level with some rotating cubes on them.
 Select one of them and Open the Level Blueprint
 
-Right click to add a new node and select **Create a reference to CubeTutorial**
-
 ![](images/hot01.jpg)
 
-Again, right click to add a new node and search "key r" to add a node that will be triggered when the key R is pressed on the keyboard.
+Right click to add a new node and select **Create a reference to CubeTutorial**
 
 ![](images/hot02.jpg)
 
-Right click and search for "hot reload" and a function "Hot Reload" should appear.
+Again, right click to add a new node and search "key r" to add a node that will be triggered when the key R is pressed on the keyboard.
 
 ![](images/hot03.jpg)
+
+Right click and search for "hot reload" and a function "Hot Reload" should appear.
+
+
 
 Now connect all nodes to get something similar to this.
 
