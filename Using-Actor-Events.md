@@ -63,4 +63,4 @@ Exit play mode, and add some more CubeTutorialBlueprint to the level, and you wi
 
 Amazing.
 
-Next: [Using-Blueprint-Properties](Using-Blueprint-Properties)
+Next: [Using Blueprint Properties](Using-Blueprint-Properties)
