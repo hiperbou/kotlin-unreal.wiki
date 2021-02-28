@@ -28,3 +28,33 @@ Tidy up and connect everything like this:
 
 ![](images/events03.jpg)
 
+Save and compile the Blueprint.
+
+Now we need to add the actual CubeTutorial class in our Kotlin project, so let's go to IntelliJ and add a class named **CubeTutorial** on the `src` folder and copy and paste this code.
+
+```kotlin
+import ue.*
+
+class CubeTutorial: KotlinObject() {
+    var yaw = 0.0
+
+    override fun Tick(deltaTime:Float) {
+        yaw += 100 * deltaTime
+        GetOwner<Actor>().K2_SetActorRotation(Rotator(Yaw  = yaw), false)
+    }
+
+    override fun BeginOverlap(other: Actor):String {
+        println("Collided with $other!")
+        return ""
+    }
+}
+```
+
+Click on the "Play" button to trigger the Build configuration  to compile our code and make it available to our Unreal project.
+
+Back on the Unreal editor, drag and drop our CubeTutorialBlueprint into the scene, and enter into play mode.
+You should see the cube rotating and a message should appear on the Javascript Console when you get close to it with the camera.
+
+![](images/events04.jpg)
+
+Amazing.
