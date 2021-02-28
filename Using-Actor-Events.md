@@ -57,4 +57,8 @@ You should see the cube rotating and a message should appear on the Javascript C
 
 ![](images/events04.jpg)
 
+Exit play mode, and add some more CubeTutorialBlueprint to the level, and you will have your own army of rotating cubes.
+
+![](images/events05.jpg)
+
 Amazing.
