@@ -37,5 +37,4 @@ There will be a Build configuration selected by default. And pressing the green 
 ![](images/idea02.jpg)
 
 
-
-
+Next: [Hello World Tutorial](Hello-World)
