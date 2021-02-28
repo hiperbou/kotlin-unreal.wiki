@@ -52,7 +52,7 @@ class CubeTutorial: KotlinObject() {
 
 Click on the "Play" button to trigger the Build configuration  to compile our code and make it available to our Unreal project.
 
-Back on the Unreal editor, drag and drop our CubeTutorialBlueprint into the scene, and enter into play mode.
+Back on the Unreal editor, drag and drop our CubeTutorialBlueprint into the level, and enter into play mode.
 You should see the cube rotating and a message should appear on the Javascript Console when you get close to it with the camera.
 
 ![](images/events04.jpg)
