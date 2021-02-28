@@ -9,7 +9,7 @@ Select one of them and Open the Level Blueprint
 
 ![](images/hot01.jpg)
 
-Right click to add a new node and select **Create a reference to CubeTutorial**
+Right click to add a new node and select **Create a reference to CubeTutorialBlueprint**
 
 ![](images/hot02.jpg)
 
