@@ -13,4 +13,5 @@ Is this production ready? My lawyers said no. But they don't have a clue about p
 * [Configure IntelliJ IDEA](Configure-IntelliJ-IDEA)
 * [Hello World Tutorial](Hello-World)
 * [Using Actor Events](Using-Actor-Events)
+* [Using Blueprint Properties](Using-Blueprint-Properties)
 * [Packaging](Packaging)
