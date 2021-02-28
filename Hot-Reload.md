@@ -1,6 +1,6 @@
 _This tutorial assumes you have completed the [Using Blueprint Properties](Using-Blueprint-Properties)._
 
-In this tutorial we will learn a method of applying code changes while being on play mode.
+In this tutorial we will learn some methods of applying code changes while being on play mode.
 
 In game programming, having low iteration times is very convenient, although changes in the code can be applyed by stopping the game and entering into play mode again, we will provide a way to reload code for a specific actor withoutd leaving play mode.
 
