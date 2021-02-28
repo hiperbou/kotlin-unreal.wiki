@@ -55,6 +55,7 @@ Now compile the code, by pressing the "play" button, and get back to the Unreal 
 Now select the instances of the CubeTutorialBlueprint you may have on your level, and change their Speed variable to different values.
 
 Enter into play mode, and you should be able to see the cubes rotating at different speeds, and also the current value of the Yaw variable will be reflected in the editor.
+Also if you change the value of the Speed variable while the game is running, you could see the cube changing its rotation speed accordingly.
 
 ![](images/properties02.jpg)
 
