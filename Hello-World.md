@@ -54,6 +54,7 @@ Now press Play on the editor, and check the Javascript Console.
 Congratulations.
  
 
+Next: [Using Actor Events](Using-Actor-Events)
 
 
 
