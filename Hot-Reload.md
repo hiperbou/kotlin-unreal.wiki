@@ -23,7 +23,7 @@ Now connect all nodes to get something similar to this.
 
 ![](images/hot04.jpg)
 
-That would make that everytime we press the key "R" the object will reload its code while we are playing.
+That would make that every time we press the key "R" the object will reload its code while we are playing.
 
 So let's enter into Play mode, and make sure  we have a nice view of our cubes so we can see the changes easily.
 Press Shift+F1 to release your mouse from the game window, and open the CubeTutorial class in IntelliJ IDEA.
