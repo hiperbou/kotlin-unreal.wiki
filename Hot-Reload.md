@@ -2,7 +2,7 @@ _This tutorial assumes you have completed the [Using Blueprint Properties](Using
 
 In this tutorial we will learn some methods of applying code changes while being on play mode.
 
-In game programming, having low iteration times is very convenient, although changes in the code can be applyed by stopping the game and entering into play mode again, we will provide a way to reload code for a specific actor withoutd leaving play mode.
+In game programming, having low iteration times is very convenient, although changes in the code can be applied by stopping the game and entering into play mode again, we will provide a way to reload code for a specific actor withoutd leaving play mode.
 
 If you finished the [Using Blueprint Properties](Using-Blueprint-Properties), you should have a level with some rotating cubes on them.
 Select one of them and Open the Level Blueprint
