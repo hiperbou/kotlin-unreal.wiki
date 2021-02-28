@@ -62,3 +62,5 @@ Also if you change the value of the Speed variable while the game is running, yo
 Is this some kind of magic?
 
 Definitely.
+
+Next: [Hot Reload](Hot-Reload)
