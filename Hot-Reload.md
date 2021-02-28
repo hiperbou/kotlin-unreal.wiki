@@ -15,11 +15,9 @@ Right click to add a new node and select **Create a reference to CubeTutorialBlu
 
 Again, right click to add a new node and search "key r" to add a node that will be triggered when the key R is pressed on the keyboard.
 
-![](images/hot03.jpg)
-
 Right click and search for "hot reload" and a function "Hot Reload" should appear.
 
-
+![](images/hot03.jpg)
 
 Now connect all nodes to get something similar to this.
 
