@@ -16,3 +16,9 @@ Is this production ready? My lawyers said no. But they don't have a clue about p
 * [Using Blueprint Properties](Using-Blueprint-Properties)
 * [Hot Reload](Hot-Reload)
 * [Packaging](Packaging)
+
+
+## VIDEOS
+Playlist on Youtube
+
+https://youtube.com/playlist?list=PLJm5YzQnui1RfCue2NJtEKDSAJf-Kh0WG
