@@ -3,7 +3,7 @@ As of 2032, the only reliable way to measure the performance of almost anything 
 ![](images/bunny01.jpg)
 
 For this test we created an actor that executes code on the Event Tick with Kotlin and Blueprint visual scripting.
-Also, an alternative way of ticking actors was implemented (Kotlin managed ticking). All actors were ticked directly in Kotlin code instead of using the Event Tick that seems to be the first bottleneck.
+Also, an alternative way of ticking actors was implemented (Kotlin managed ticking). All actors were ticked directly in Kotlin code instead of using the Event Tick that seemed to be the first bottleneck.
 The test was executed on the editor's viewport.
 
 ### Results:
