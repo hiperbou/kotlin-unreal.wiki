@@ -46,7 +46,7 @@ class CubeTutorial: KotlinObject() {
         val actor = GetOwner<CubeTutorialActor>()
         accumulatedDeltaTime += deltaTime
         actor.Yaw = 45.0f * cos(accumulatedDeltaTime)
-        actor.K2_SetActorRotation(Rotator(Yaw  = actor.Yaw), false)
+        actor.SetActorRotation(Rotator(Yaw  = actor.Yaw), false)
     }
 
     override fun BeginOverlap(other: Actor):String {
