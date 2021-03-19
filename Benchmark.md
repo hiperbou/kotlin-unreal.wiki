@@ -53,6 +53,6 @@ It seems that is not healthy to have so many actors on your game at once, so be 
 
 Run the included BunnyMark level. Make sure to display the fps on screen using the console command "stat fps".
 Press a key to add bunnies to the level.
-Pressing K will add **Kotlin** bunnies
-Pressing O will add **Kotlin managed ticking** bunnies
-Pressing B will add **Blueprint** bunnies
+* Pressing K will add **Kotlin** bunnies
+* Pressing O will add **Kotlin managed ticking** bunnies
+* Pressing B will add **Blueprint** bunnies
