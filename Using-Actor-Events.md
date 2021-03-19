@@ -40,7 +40,7 @@ class CubeTutorial: KotlinObject() {
 
     override fun Tick(deltaTime:Float) {
         yaw += 100 * deltaTime
-        GetOwner<Actor>().K2_SetActorRotation(Rotator(Yaw  = yaw), false)
+        GetOwner<Actor>().SetActorRotation(Rotator(Yaw  = yaw), false)
     }
 
     override fun BeginOverlap(other: Actor):String {
