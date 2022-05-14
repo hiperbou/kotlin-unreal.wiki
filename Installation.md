@@ -7,7 +7,7 @@ kotlin-unreal is developed using Unreal 4.26.1-5.0.1 and Kotlin 1.4.31, but may 
 * Install Unreal.js plugin in your engine. The easiest way is finding it on the Unreal Marketplace:
 https://www.unrealengine.com/marketplace/en-US/product/unrealjs
 
-If you can find it in the Unreal Marketplace, you can install it manually following this instructions:
+If you can't find it in the Unreal Marketplace, you can install it manually following this instructions:
 https://github.com/ncsoft/Unreal.js/
 
 ## Check if your installation is correct
