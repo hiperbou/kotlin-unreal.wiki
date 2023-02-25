@@ -2,6 +2,8 @@
 
 kotlin-unreal is developed using Unreal 4.26.1-5.0.1 and Kotlin 1.4.31, but may work with other versions too.
 
+Make sure you can build and run a Unreal C++ project. If you are not sure, create a new Third Person C++ Project and install all the required dependencies.
+
 ## Install Unreal.js
 
 * Install Unreal.js plugin in your engine. The easiest way is finding it on the Unreal Marketplace:
