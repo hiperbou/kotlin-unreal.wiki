@@ -13,6 +13,8 @@ _The following instructions are only for the old IntelliJ IDEA project versions 
 
 ## Adding the copyjs external tool to InteliJ IDEA (Deprecated)
 
+_The following instructions are only for the old IntelliJ IDEA project versions prior 2023-04-30 and it's only required if you're using an old branch._
+
 First we need to add an external tool to run a batch file that will copy the compiled code to our Content folder.
 
 Go to (or a similar directory depending on your IDEA version):
@@ -42,6 +44,8 @@ Here you can see the configuration needed.
 
 
 ## Open and compile the kotlin-examples project (Deprecated)
+
+_The following instructions are only for the old IntelliJ IDEA project versions prior 2023-04-30 and it's only required if you're using an old branch._
 
 Open IntelliJ IDEA and open the project located at `kotlin-unreal\kotlin-examples`. The folder should contain the file `kotlin-examples.iml` wich is the IntelliJ IDEA project.
 
